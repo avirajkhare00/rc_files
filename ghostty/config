@@ -1,0 +1,7 @@
+theme = aurora
+background-opacity = 0.8
+font-size = 14
+title = "Hello Aviraj!"
+font-feature = -liga
+font-thicken = true
+
